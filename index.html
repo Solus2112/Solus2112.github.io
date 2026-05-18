@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人博客</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="reading-progress"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">B</span>
+          我的博客
+        </a>
+        <div class="nav-links">
+          <a href="index.html">首页</a>
+          <a href="about.html">关于</a>
+          <button class="theme-toggle" title="切换主题"></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-badge"><span class="dot"></span>持续更新中</div>
+      <h1>用文字记录<span class="gradient-text">思考与成长</span></h1>
+      <p class="hero-subtitle">技术笔记、读书感悟、生活随想——在这个数字花园里自由生长。</p>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-number" id="hero-post-count">0</div><div class="stat-label">篇文章</div></div>
+        <div class="stat"><div class="stat-number" id="hero-tag-count">0</div><div class="stat-label">个标签</div></div>
+        <div class="stat"><div class="stat-number" id="hero-word-count">0</div><div class="stat-label">总字数</div></div>
+      </div>
+    </section>
+
+    <!-- Search & Filter -->
+    <div class="search-wrapper">
+      <input type="text" class="search-input" placeholder="搜索文章标题、内容或标签...">
+    </div>
+    <div class="tags-filter"></div>
+
+    <!-- Post List -->
+    <section class="post-list"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-gradient"></div>
+    <p>&copy; 2026 我的博客 · Built with love</p>
+  </footer>
+
+  <button class="back-to-top" title="回到顶部">↑</button>
+
+  <script src="js/posts.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
